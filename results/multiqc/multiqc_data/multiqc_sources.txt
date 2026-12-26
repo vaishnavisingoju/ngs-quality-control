@@ -1,0 +1,3 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	SRR11542244_1	/home/vaishnavi/ngs-quality-control/results/fastqc/SRR11542244_1_fastqc.zip
+FastQC	all_sections	SRR11542244_2	/home/vaishnavi/ngs-quality-control/results/fastqc/SRR11542244_2_fastqc.zip
